@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Z7 Store — بيع وشراء حسابات الألعاب</title>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;900&family=Rajdhani:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* flash highlight for topup scroll target */
+    .section-highlight { animation: sectionFlash .8s ease; }
+    @keyframes sectionFlash {
+      0%,100%{ box-shadow:none; }
+      40%{ box-shadow:0 0 60px rgba(77,207,255,0.25); }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ══════════ NAVBAR ══════════ -->
+<nav>
+  <a href="#" class="logo">
+    <div class="logo-icon">Z7</div>
+    <div>
+      <div class="logo-text">Z7 STORE</div>
+      <span class="logo-sub">GAMING MARKETPLACE</span>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#accounts">حسابات</a></li>
+    <li><a href="#topup">شحن</a></li>
+    <li><a href="#download">تحميل</a></li>
+    <li><a href="#features">المميزات</a></li>
+    <li><a href="#contact" class="nav-cta">تواصل معنا</a></li>
+  </ul>
+</nav>
+
+<!-- ══════════ HERO ══════════ -->
+<div class="hero">
+  <div class="hero-badge">
+    <span class="badge-dot"></span>
+    متاح 24/7 — آمن ومضمون
+  </div>
+
+  <h1>سوق الألعاب<br><span>الأول عربياً</span></h1>
+
+  <p class="hero-desc">
+    بيع وشراء حسابات الألعاب وشحناتها بأفضل الأسعار وضمان كامل.
+    آمن، سريع، موثوق.
+  </p>
+
+  <div class="hero-btns">
+    <a href="#accounts" class="btn-primary">
+      <img src="icons/gamepad.svg" alt="">
+      تصفح الحسابات
+    </a>
+    <a href="#topup" class="btn-secondary">
+      <img src="icons/diamond.svg" alt="">
+      شحن الآن
+    </a>
+  </div>
+
+  <!-- تحميل التطبيق في أعلى الصفحة -->
+  <div class="hero-download">
+    <div class="hero-download-box glass">
+      <div class="hero-download-title">
+        <img src="icons/download.svg" alt="">
+        حمّل تطبيق Z7 Store الآن
+      </div>
+      <div class="dl-btns-row">
+        <a href="#" id="dl-appstore" class="dl-btn dl-btn-primary">
+          <img src="icons/apple.svg" alt="App Store">
+          <div class="dl-btn-text">
+            <small>متاح على</small>
+            <strong>App Store</strong>
+          </div>
+        </a>
+        <a href="#" id="dl-googleplay" class="dl-btn dl-btn-primary">
+          <img src="icons/android.svg" alt="Google Play">
+          <div class="dl-btn-text">
+            <small>احصل عليه من</small>
+            <strong>Google Play</strong>
+          </div>
+        </a>
+        <a href="#" id="dl-apk" class="dl-btn dl-btn-secondary">
+          <img src="icons/download.svg" alt="APK">
+          <div class="dl-btn-text">
+            <small>تحميل مباشر</small>
+            <strong>APK File</strong>
+          </div>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-stats">
+    <div class="stat">
+      <div class="stat-num">+12K</div>
+      <div class="stat-label">مستخدم نشط</div>
+    </div>
+    <div class="stat-divider"></div>
+    <div class="stat">
+      <div class="stat-num">+5K</div>
+      <div class="stat-label">حساب مباع</div>
+    </div>
+    <div class="stat-divider"></div>
+    <div class="stat">
+      <div class="stat-num">99%</div>
+      <div class="stat-label">رضا العملاء</div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════ CATEGORIES ══════════ -->
+<section id="accounts">
+  <div class="section-title reveal">
+    <h2>تصفح حسب <span>اللعبة</span></h2>
+    <p>اختر لعبتك المفضلة وتصفح أفضل الحسابات</p>
+  </div>
+  <div class="cats-grid reveal">
+    <a href="#" class="cat-card glass">
+      <img src="icons/bloxfruits.svg" alt="Blox Fruits" class="cat-icon">
+      <div class="cat-name">Blox Fruits</div>
+      <div class="cat-count">+340 حساب</div>
+    </a>
+    <a href="#" class="cat-card glass">
+      <img src="icons/crosshair.svg" alt="Free Fire" class="cat-icon">
+      <div class="cat-name">Free Fire</div>
+      <div class="cat-count">+210 حساب</div>
+    </a>
+    <a href="#" class="cat-card glass">
+      <img src="icons/sword.svg" alt="PUBG" class="cat-icon">
+      <div class="cat-name">PUBG Mobile</div>
+      <div class="cat-count">+180 حساب</div>
+    </a>
+    <a href="#" class="cat-card glass">
+      <img src="icons/crosshair.svg" alt="Fortnite" class="cat-icon">
+      <div class="cat-name">Fortnite</div>
+      <div class="cat-count">+95 حساب</div>
+    </a>
+    <a href="#" class="cat-card glass">
+      <img src="icons/star.svg" alt="Genshin" class="cat-icon">
+      <div class="cat-name">Genshin Impact</div>
+      <div class="cat-count">+60 حساب</div>
+    </a>
+    <a href="#" class="cat-card glass">
+      <img src="icons/crosshair.svg" alt="Valorant" class="cat-icon">
+      <div class="cat-name">Valorant</div>
+      <div class="cat-count">+75 حساب</div>
+    </a>
+    <a href="#" class="cat-card glass">
+      <img src="icons/sword.svg" alt="Minecraft" class="cat-icon">
+      <div class="cat-name">Minecraft</div>
+      <div class="cat-count">+50 حساب</div>
+    </a>
+    <a href="#" class="cat-card glass">
+      <img src="icons/gamepad.svg" alt="أخرى" class="cat-icon">
+      <div class="cat-name">أخرى</div>
+      <div class="cat-count">+120 حساب</div>
+    </a>
+  </div>
+</section>
+
+<!-- ══════════ FEATURED ACCOUNTS ══════════ -->
+<section>
+  <div class="section-title reveal">
+    <h2>حسابات <span>مميزة</span></h2>
+    <p>أفضل الحسابات المتاحة الآن بضمان كامل</p>
+  </div>
+  <div class="cards-grid">
+
+    <div class="item-card glass reveal">
+      <div class="card-img">
+        <img src="icons/bloxfruits.svg" alt="Blox Fruits" class="game-img">
+        <div class="card-badge">مميز</div>
+      </div>
+      <div class="card-body">
+        <div class="card-game">Blox Fruits</div>
+        <div class="card-title">حساب ماكس لفل + جميع الفواكه</div>
+        <div class="card-meta">
+          <span class="meta-tag">لفل 2450</span>
+          <span class="meta-tag">كل الأسلحة</span>
+          <span class="meta-tag">مضمون</span>
+        </div>
+        <div class="card-footer">
+          <div class="card-price">45 <span>دولار</span></div>
+          <button class="btn-buy">شراء الآن</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="item-card glass reveal">
+      <div class="card-img">
+        <img src="icons/crosshair.svg" alt="Free Fire" class="game-img">
+        <div class="card-badge">نادر</div>
+      </div>
+      <div class="card-body">
+        <div class="card-game">Free Fire</div>
+        <div class="card-title">حساب ألماس + سكنات حصرية</div>
+        <div class="card-meta">
+          <span class="meta-tag">رتبة Heroic</span>
+          <span class="meta-tag">5000 ألماس</span>
+          <span class="meta-tag">مضمون</span>
+        </div>
+        <div class="card-footer">
+          <div class="card-price">30 <span>دولار</span></div>
+          <button class="btn-buy">شراء الآن</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="item-card glass reveal">
+      <div class="card-img">
+        <img src="icons/sword.svg" alt="PUBG" class="game-img">
+        <div class="card-badge">عرض</div>
+      </div>
+      <div class="card-body">
+        <div class="card-game">PUBG Mobile</div>
+        <div class="card-title">حساب كوني C8 + سكنات ذهبية</div>
+        <div class="card-meta">
+          <span class="meta-tag">Conqueror</span>
+          <span class="meta-tag">UC 10,000</span>
+          <span class="meta-tag">مضمون</span>
+        </div>
+        <div class="card-footer">
+          <div class="card-price">80 <span>دولار</span></div>
+          <button class="btn-buy">شراء الآن</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="item-card glass reveal">
+      <div class="card-img">
+        <img src="icons/star.svg" alt="Genshin" class="game-img">
+        <div class="card-badge">جديد</div>
+      </div>
+      <div class="card-body">
+        <div class="card-game">Genshin Impact</div>
+        <div class="card-title">حساب AR58 + شخصيات 5 نجوم</div>
+        <div class="card-meta">
+          <span class="meta-tag">AR 58</span>
+          <span class="meta-tag">10 شخصيات</span>
+          <span class="meta-tag">مضمون</span>
+        </div>
+        <div class="card-footer">
+          <div class="card-price">60 <span>دولار</span></div>
+          <button class="btn-buy">شراء الآن</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ══════════ FEATURES ══════════ -->
+<section id="features">
+  <div class="section-title reveal">
+    <h2>ليش <span>Z7 Store؟</span></h2>
+    <p>نقدم أفضل تجربة شراء وبيع في منطقة MENA</p>
+  </div>
+  <div class="features-grid">
+    <div class="feature-card glass reveal">
+      <img src="icons/shield.svg" alt="" class="feature-icon">
+      <div class="feature-title">ضمان كامل</div>
+      <div class="feature-desc">جميع الحسابات مضمونة لمدة 7 أيام مع استرداد كامل في حال وجود أي مشكلة.</div>
+    </div>
+    <div class="feature-card glass reveal">
+      <img src="icons/lightning.svg" alt="" class="feature-icon">
+      <div class="feature-title">تسليم فوري</div>
+      <div class="feature-desc">استلم حسابك أو شحنتك خلال دقائق بعد إتمام الدفع مباشرةً.</div>
+    </div>
+    <div class="feature-card glass reveal">
+      <img src="icons/chat.svg" alt="" class="feature-icon">
+      <div class="feature-title">دعم 24/7</div>
+      <div class="feature-desc">فريق دعم متاح على مدار الساعة عبر واتساب وتيليجرام لحل أي مشكلة.</div>
+    </div>
+    <div class="feature-card glass reveal">
+      <img src="icons/card.svg" alt="" class="feature-icon">
+      <div class="feature-title">دفع آمن</div>
+      <div class="feature-desc">ندعم PayPal، Vodafone Cash، Binance Pay، وجميع طرق الدفع المحلية.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ TOPUP (آخر شي) ══════════ -->
+<section id="topup">
+  <div class="section-title reveal">
+    <h2>شحن <span>الألعاب</span></h2>
+    <p>اشحن لعبتك بأسرع طريقة وأقل سعر — اضغط اشحن الآن للتحميل</p>
+  </div>
+  <div class="topup-grid">
+    <div class="topup-card glass reveal">
+      <img src="icons/bloxfruits.svg" alt="Robux" class="topup-logo">
+      <div class="topup-name">Robux</div>
+      <div class="topup-desc">شحن روبوكس لجميع الحسابات</div>
+      <a href="#download" class="topup-btn">اشحن الآن</a>
+    </div>
+    <div class="topup-card glass reveal">
+      <img src="icons/diamond.svg" alt="الماس" class="topup-logo">
+      <div class="topup-name">Free Fire ألماس</div>
+      <div class="topup-desc">أرخص أسعار الألماس في السوق</div>
+      <a href="#download" class="topup-btn">اشحن الآن</a>
+    </div>
+    <div class="topup-card glass reveal">
+      <img src="icons/crosshair.svg" alt="UC" class="topup-logo">
+      <div class="topup-name">UC — PUBG</div>
+      <div class="topup-desc">شحن UC فوري وآمن</div>
+      <a href="#download" class="topup-btn">اشحن الآن</a>
+    </div>
+    <div class="topup-card glass reveal">
+      <img src="icons/sword.svg" alt="VP" class="topup-logo">
+      <div class="topup-name">VP — Valorant</div>
+      <div class="topup-desc">Valorant Points بأحسن سعر</div>
+      <a href="#download" class="topup-btn">اشحن الآن</a>
+    </div>
+    <div class="topup-card glass reveal">
+      <img src="icons/star.svg" alt="Genshin" class="topup-logo">
+      <div class="topup-name">Wishes — Genshin</div>
+      <div class="topup-desc">Genesis Crystals و Welkins</div>
+      <a href="#download" class="topup-btn">اشحن الآن</a>
+    </div>
+    <div class="topup-card glass reveal">
+      <img src="icons/card.svg" alt="بطاقات" class="topup-logo">
+      <div class="topup-name">بطاقات PSN / Xbox</div>
+      <div class="topup-desc">بطاقات رقمية لجميع المنصات</div>
+      <a href="#download" class="topup-btn">اشحن الآن</a>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ DOWNLOAD (بعد topup) ══════════ -->
+<section id="download" style="padding-top:20px;">
+  <div class="section-title reveal">
+    <h2>حمّل <span>التطبيق</span></h2>
+    <p>تجربة أفضل، إشعارات فورية، وعروض حصرية على التطبيق</p>
+  </div>
+  <div class="hero-download reveal" style="max-width:600px;margin:0 auto;">
+    <div class="hero-download-box glass" style="padding:36px 32px;gap:20px;">
+      <div class="hero-download-title" style="font-size:17px;">
+        <img src="icons/download.svg" alt="" style="width:24px;height:24px;">
+        تحميل Z7 Store
+      </div>
+      <div class="dl-btns-row">
+        <a href="#" id="dl-appstore-2" class="dl-btn dl-btn-primary">
+          <img src="icons/apple.svg" alt="App Store">
+          <div class="dl-btn-text">
+            <small>متاح على</small>
+            <strong>App Store</strong>
+          </div>
+        </a>
+        <a href="#" id="dl-googleplay-2" class="dl-btn dl-btn-primary">
+          <img src="icons/android.svg" alt="Google Play">
+          <div class="dl-btn-text">
+            <small>احصل عليه من</small>
+            <strong>Google Play</strong>
+          </div>
+        </a>
+        <a href="#" id="dl-apk-2" class="dl-btn dl-btn-secondary">
+          <img src="icons/download.svg" alt="APK">
+          <div class="dl-btn-text">
+            <small>تحميل مباشر</small>
+            <strong>APK File</strong>
+          </div>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ FOOTER ══════════ -->
+<footer id="contact">
+  <div class="footer-copy">
+    جميع الحقوق محفوظة &copy; 2025 &mdash; <strong>Z7 Store</strong>
+    &nbsp;|&nbsp; لا يجوز نسخ أو إعادة نشر أي محتوى دون إذن مسبق
+  </div>
+  <div class="footer-links">
+    <a href="#">سياسة الخصوصية</a>
+    <a href="#">شروط الاستخدام</a>
+    <a href="#">عن Z7</a>
+  </div>
+  <div class="footer-social">
+    <a href="#" class="social-btn"><img src="icons/chat.svg" alt="واتساب"></a>
+    <a href="#" class="social-btn"><img src="icons/chat.svg" alt="تيليجرام"></a>
+    <a href="#" class="social-btn"><img src="icons/star.svg" alt="تويتر"></a>
+    <a href="#" class="social-btn"><img src="icons/gamepad.svg" alt="Discord"></a>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
